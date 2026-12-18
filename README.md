@@ -20,7 +20,7 @@ daily-learning/
 
 ## 进度 / Progress
 
-已完成 Done: **24** 天 day(s) · 🧮 13 · 📝 11
+已完成 Done: **25** 天 day(s) · 🧮 13 · 📝 12
 
 | 日期 Date | 类型 Type | 标题 Title | 链接 Link |
 |---|---|---|---|
@@ -48,6 +48,7 @@ daily-learning/
 | 2026-11-18 | 🧮 算法 Algorithm | 账户合并 Accounts Merge（并查集 Union-Find：路径压缩 + 按大小合并，DFS 对照） | [algorithms/2026-11-18-accounts-merge.py](algorithms/2026-11-18-accounts-merge.py) |
 | 2026-12-15 | 📝 笔记 Note | Python sqlite3 实战：参数化查询、事务 commit/rollback、Row 工厂、内存库 | [notes/2026-12-15-python-sqlite3.md](notes/2026-12-15-python-sqlite3.md) |
 | 2026-12-16 | 🧮 算法 Algorithm | 接雨水 Trapping Rain Water（双指针 two pointers + 单调栈对照） | [algorithms/2026-12-16-trapping-rain-water.py](algorithms/2026-12-16-trapping-rain-water.py) |
+| 2026-12-17 | 📝 笔记 Note | Python concurrent.futures 实战：线程池、进程池、as_completed、超时与取消 | [notes/2026-12-17-python-concurrent-futures.md](notes/2026-12-17-python-concurrent-futures.md) |
 
 ## License
 
