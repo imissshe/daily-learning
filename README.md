@@ -20,7 +20,7 @@ daily-learning/
 
 ## 进度 / Progress
 
-已完成 Done: **26** 天 day(s) · 🧮 14 · 📝 12
+已完成 Done: **27** 天 day(s) · 🧮 14 · 📝 13
 
 | 日期 Date | 类型 Type | 标题 Title | 链接 Link |
 |---|---|---|---|
@@ -50,6 +50,7 @@ daily-learning/
 | 2026-12-16 | 🧮 算法 Algorithm | 接雨水 Trapping Rain Water（双指针 two pointers + 单调栈对照） | [algorithms/2026-12-16-trapping-rain-water.py](algorithms/2026-12-16-trapping-rain-water.py) |
 | 2026-12-17 | 📝 笔记 Note | Python concurrent.futures 实战：线程池、进程池、as_completed、超时与取消 | [notes/2026-12-17-python-concurrent-futures.md](notes/2026-12-17-python-concurrent-futures.md) |
 | 2026-12-23 | 🧮 算法 Algorithm | 柱状图中最大的矩形 Largest Rectangle in Histogram（单调栈 monotonic stack + 左右边界对照） | [algorithms/2026-12-23-largest-rectangle-in-histogram.py](algorithms/2026-12-23-largest-rectangle-in-histogram.py) |
+| 2026-12-30 | 📝 笔记 Note | Python argparse 实战：命令行参数、子命令与互斥选项 | [notes/2026-12-30-python-argparse.md](notes/2026-12-30-python-argparse.md) |
 
 ## License
 
